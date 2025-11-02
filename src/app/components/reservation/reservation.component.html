@@ -1,0 +1,107 @@
+<!-- reservation.component.html
+/*<div class="container mt-4">
+  <h2>Réservation de véhicule</h2>
+
+  <form [formGroup]="reservationForm" (ngSubmit)="onSubmit()" class="mt-4">
+    <div class="row">
+      <div class="col-md-6">
+        <div class="form-group mb-3">
+          <label>Véhicule</label>
+          <select formControlName="vehiculeId" class="form-control">
+            <option value="">Sélectionnez un véhicule</option>
+            <option *ngFor="let v of vehicules" [value]="v.id">{{v.nom}}</option>
+          </select>
+        </div>
+
+        <div class="form-group mb-3">
+          <label>Date et heure</label>
+          <input type="datetime-local" formControlName="dateHeureReservation" class="form-control">
+        </div>
+
+        <div class="form-group mb-3">
+          <label>Lieu de prise en charge</label>
+          <input type="text" formControlName="lieuPriseEnCharge" class="form-control"
+                 (blur)="calculerDistance()">
+        </div>
+
+        <div class="form-group mb-3">
+          <label>Lieu de dépose</label>
+          <input type="text" formControlName="lieuDepose" class="form-control"
+                 (blur)="calculerDistance()">
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="form-group mb-3">
+          <label>Nombre de passagers</label>
+          <input type="number" formControlName="nombrePassagers" class="form-control">
+        </div>
+
+        <div class="form-group mb-3">
+          <label>Bagages cabine</label>
+          <input type="number" formControlName="nombreBagagesCabine" class="form-control">
+        </div>
+
+        <div class="form-group mb-3">
+          <label>Bagages soute</label>
+          <input type="number" formControlName="nombreBagagesSoute" class="form-control">
+        </div>
+
+        <div class="form-check mb-3">
+          <input type="checkbox" formControlName="siegeBebe" class="form-check-input" id="siegeBebe">
+          <label class="form-check-label" for="siegeBebe">Siège bébé</label>
+        </div>
+
+        <div class="form-check mb-3">
+          <input type="checkbox" formControlName="rehausseur" class="form-check-input" id="rehausseur">
+          <label class="form-check-label" for="rehausseur">Rehausseur</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <h4>Informations client</h4>
+        <div class="form-group mb-3">
+          <label>Nom</label>
+          <input type="text" formControlName="nomClient" class="form-control">
+        </div>
+
+        <div class="form-group mb-3">
+          <label>Prénom</label>
+          <input type="text" formControlName="prenomClient" class="form-control">
+        </div>
+
+        <div class="form-group mb-3">
+          <label>Email</label>
+          <input type="email" formControlName="emailClient" class="form-control">
+        </div>
+
+        <div class="form-group mb-3">
+          <label>Téléphone</label>
+          <input type="tel" formControlName="telephoneClient" class="form-control">
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-body">
+            <h5>Récapitulatif</h5>
+            <p>Distance : {{distance}} km</p>
+            <p>Montant total : {{montantTotal}} €</p>
+          </div>
+        </div>
+
+        <div class="form-check mt-3">
+          <input type="checkbox" formControlName="cgvAcceptees" class="form-check-input" id="cgv">
+          <label class="form-check-label" for="cgv">J'accepte les CGV</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary mt-3" [disabled]="!reservationForm.valid">
+          Réserver
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+-->

@@ -1,1 +1,84 @@
-/* You can add global styles to this file, and also import other style files */
+/*@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}/* You can add global styles to this file, and also import other style files */
+
+/* Add to styles.css */
+.dark-theme-dialog .mat-mdc-dialog-container {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.dark-theme-dialog .mat-mdc-dialog-title {
+  color: #d4af37;
+}
+
+.dark-theme-dialog mat-form-field {
+  color: #ffffff;
+}
+
+.success-snackbar {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.success-snackbar .mat-simple-snackbar-action {
+  color: #d4af37;
+}
+
+:root {
+  --e-global-color-primary: #B19540;
+  --e-global-color-secondary: #000000;
+  --e-global-color-text: #6D6D6D;
+  --e-global-color-accent: #A7A7A7;
+}
+
+.error-snackbar {
+  background-color: #1e1e1e !important;
+  color: #e57373 !important;
+  border-left: 4px solid #e57373;
+}
+
+.error-snackbar .mat-simple-snackbar-action {
+  color: #B19540;
+}
+
+.success-snackbar {
+  background-color: #1e1e1e !important;
+  color: #81c784 !important;
+  border-left: 4px solid #81c784;
+}
+
+.success-snackbar .mat-simple-snackbar-action {
+  color: #B19540;
+}
+
+
+
+/* Styles pour les panneaux des menus déroulants */
+.mat-mdc-select-panel,
+.mat-mdc-autocomplete-panel {
+  background-color: white !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+.mat-mdc-option {
+  background-color: white !important;
+}
+
+.mat-mdc-option:hover:not(.mdc-list-item--disabled) {
+  background-color: #f5f5f5 !important;
+}
+
+.mat-mdc-option.mdc-list-item--selected {
+  background-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+/* Styles spécifiques pour l'autocomplete */
+.address-option {
+  padding: 4px 0;
+}
+
